@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carretón del Mate — Mates, termos, bombillas y accesorios materos de calidad. Regalos personalizados con envío a todo el país.">
+  <meta name="keywords" content="mate, termos, bombillas, accesorios materos, regalos personalizados, mate argentino">
+  <meta name="author" content="Carretón del Mate">
+  <meta name="theme-color" content="#355E3B">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Carretón del Mate — Productos Materos de Calidad">
+  <meta property="og:description" content="Descubrí productos materos de calidad, diseño y estilo para disfrutar cada momento.">
+  <meta property="og:type" content="website">
+  
+  <title>Carretón del Mate — Productos Materos de Calidad</title>
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧉</text></svg>">
+</head>
+<body>
+  
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#hero" class="nav__logo" aria-label="Carretón del Mate — Inicio">
+        <div class="nav__logo-icon">🧉</div>
+        <span class="nav__logo-text">Carretón <em>del Mate</em></span>
+      </a>
+      
+      <div class="nav__menu" id="navMenu">
+        <a href="#nosotros" class="nav__link">Nosotros</a>
+        <a href="#categorias" class="nav__link">Categorías</a>
+        <a href="#productos" class="nav__link">Productos</a>
+        <a href="#testimonios" class="nav__link">Testimonios</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </div>
+      
+      <button class="nav__hamburger" id="navHamburger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav__overlay" id="navOverlay"></div>
+    </nav>
+  </header>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="hero_bg.jpg" alt="Mesa con mates, termos y accesorios materos" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+    
+    <div class="hero__particles" id="heroParticles"></div>
+    
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span>🧉</span> Productos materos de calidad
+      </div>
+      <h1 class="hero__title">
+        El mate nos <em>une.</em><br>
+        Nosotros te damos los mejores compañeros para cada ronda.
+      </h1>
+      <p class="hero__subtitle">
+        Descubrí productos materos de calidad, diseño y estilo para disfrutar cada momento.
+      </p>
+      <div class="hero__actions">
+        <a href="#productos" class="btn btn--primary" id="heroCtaPrimary">Ver productos</a>
+        <a href="#contacto" class="btn btn--secondary" id="heroCtaSecondary">Contactanos</a>
+      </div>
+    </div>
+    
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-mouse"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+  <!-- ============ SOBRE NOSOTROS ============ -->
+  <section class="section about" id="nosotros">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrapper reveal">
+          <!-- SVG illustration as about image -->
+          <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:420px;background:#F5F1E8;border-radius:16px;">
+            <!-- Warm background scene -->
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#E8C87A" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#F5F1E8"/>
+              </linearGradient>
+              <linearGradient id="tableGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7A5230"/>
+                <stop offset="100%" stop-color="#5C3D23"/>
+              </linearGradient>
+            </defs>
+            <!-- Sky/background -->
+            <rect width="600" height="420" fill="url(#skyGrad)" rx="16"/>
+            <!-- Table surface -->
+            <rect x="0" y="250" width="600" height="170" fill="url(#tableGrad)" rx="0"/>
+            <rect x="0" y="245" width="600" height="15" fill="#8B6340" rx="3"/>
+            <!-- Mate gourd -->
+            <ellipse cx="200" cy="320" rx="55" ry="50" fill="#5C3D23"/>
+            <ellipse cx="200" cy="310" rx="50" ry="30" fill="#7A5230"/>
+            <ellipse cx="200" cy="305" rx="42" ry="22" fill="#355E3B"/>
+            <ellipse cx="200" cy="303" rx="35" ry="16" fill="#4a7a52"/>
+            <!-- Bombilla in mate -->
+            <line x1="215" y1="302" x2="245" y2="230" stroke="#C79A45" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="246" cy="228" r="5" fill="#C79A45"/>
+            <!-- Thermos -->
+            <rect x="370" y="220" width="50" height="100" rx="8" fill="#355E3B"/>
+            <rect x="365" y="215" width="60" height="15" rx="4" fill="#2a4b30"/>
+            <rect x="368" y="208" width="54" height="12" rx="4" fill="#4a7a52"/>
+            <rect x="380" y="198" width="30" height="14" rx="3" fill="#2a4b30"/>
+            <!-- Handle -->
+            <path d="M420 235 Q 440 260 420 290" stroke="#2a4b30" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <!-- Second mate (smaller, behind) -->
+            <ellipse cx="480" cy="315" rx="35" ry="35" fill="#8B6340"/>
+            <ellipse cx="480" cy="308" rx="32" ry="20" fill="#A0754A"/>
+            <ellipse cx="480" cy="305" rx="26" ry="14" fill="#355E3B"/>
+            <!-- Sugar bowl -->
+            <rect x="100" y="300" width="40" height="25" rx="8" fill="#F5F1E8" stroke="#C79A45" stroke-width="1.5"/>
+            <ellipse cx="120" cy="300" rx="20" ry="6" fill="#F5F1E8" stroke="#C79A45" stroke-width="1.5"/>
+            <!-- Spoon -->
+            <line x1="125" y1="298" x2="140" y2="270" stroke="#C79A45" stroke-width="2" stroke-linecap="round"/>
+            <!-- Plant in background -->
+            <rect x="50" y="150" width="30" height="100" rx="5" fill="#7A5230"/>
+            <circle cx="65" cy="140" r="35" fill="#355E3B" opacity="0.7"/>
+            <circle cx="45" cy="150" r="25" fill="#4a7a52" opacity="0.7"/>
+            <circle cx="75" cy="155" r="20" fill="#2a4b30" opacity="0.5"/>
+            <!-- Warm light rays -->
+            <circle cx="500" cy="80" r="60" fill="#C79A45" opacity="0.15"/>
+            <circle cx="500" cy="80" r="40" fill="#C79A45" opacity="0.1"/>
+            <!-- People silhouettes (friends sharing mate) -->
+            <circle cx="300" cy="140" r="22" fill="#5C3D23" opacity="0.3"/>
+            <rect x="282" y="160" width="36" height="60" rx="10" fill="#5C3D23" opacity="0.3"/>
+            <circle cx="350" cy="145" r="20" fill="#7A5230" opacity="0.3"/>
+            <rect x="334" y="163" width="32" height="55" rx="10" fill="#7A5230" opacity="0.3"/>
+          </svg>
+          <div class="about__image-accent"></div>
+        </div>
+        
+        <div class="about__content reveal reveal--delay-2">
+          <span class="about__label">Nuestra historia</span>
+          <h2 class="about__title">Pasión por el mate,<br><span>tradición argentina</span></h2>
+          <div class="about__divider"></div>
+          <p class="about__text">
+            Carretón del Mate nació con la idea de acercar productos materos de calidad a quienes disfrutan compartir un buen mate. Creemos que cada ronda representa un momento especial y queremos acompañarte con productos que duren muchos años.
+          </p>
+          <div class="about__quote">
+            <p>"Compartir un mate es compartir un momento."</p>
+          </div>
+          <div class="about__stats">
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="500">0</div>
+              <div class="about__stat-label">Clientes felices</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="200">0</div>
+              <div class="about__stat-label">Productos</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="23">0</div>
+              <div class="about__stat-label">Provincias</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ CATEGORÍAS ============ -->
+  <section class="section categories" id="categorias">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Explorá nuestras líneas</span>
+        <h2 class="section-header__title">Categorías de <span>Productos</span></h2>
+        <div class="section-header__divider"></div>
+        <p class="section-header__subtitle">Todo lo que necesitás para disfrutar la mejor experiencia matera.</p>
+      </div>
+      
+      <div class="categories__grid">
+        <!-- Mates -->
+        <div class="category-card reveal reveal--delay-1" id="catMates">
+          <svg class="category-card__image" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mateBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5C3D23"/><stop offset="100%" stop-color="#3D2815"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#mateBg)"/>
+            <ellipse cx="150" cy="280" rx="80" ry="75" fill="#7A5230"/>
+            <ellipse cx="150" cy="265" rx="72" ry="40" fill="#8B6340"/>
+            <ellipse cx="150" cy="258" rx="60" ry="30" fill="#355E3B"/>
+            <ellipse cx="150" cy="254" rx="50" ry="22" fill="#4a7a52"/>
+            <!-- Silver rim -->
+            <ellipse cx="150" cy="260" rx="65" ry="33" fill="none" stroke="#C79A45" stroke-width="3"/>
+            <!-- Yerba texture -->
+            <circle cx="140" cy="250" r="4" fill="#2a4b30" opacity="0.5"/>
+            <circle cx="155" cy="248" r="3" fill="#2a4b30" opacity="0.5"/>
+            <circle cx="145" cy="256" r="3.5" fill="#2a4b30" opacity="0.5"/>
+            <!-- Bombilla -->
+            <line x1="165" y1="253" x2="200" y2="170" stroke="#C79A45" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="201" cy="168" r="6" fill="#C79A45"/>
+            <!-- Decorative -->
+            <circle cx="150" cy="100" r="50" fill="#C79A45" opacity="0.08"/>
+            <text x="150" y="120" font-family="serif" font-size="24" fill="#C79A45" text-anchor="middle" opacity="0.3">🧉</text>
+          </svg>
+          <div class="category-card__overlay">
+            <span class="category-card__emoji">🧉</span>
+            <h3 class="category-card__title">Mates</h3>
+            <p class="category-card__desc">Mates de algarrobo, calabaza, cerámica y más. Calidad artesanal en cada pieza.</p>
+            <a href="#productos" class="category-card__link">Ver más →</a>
+          </div>
+        </div>
+        
+        <!-- Termos -->
+        <div class="category-card reveal reveal--delay-2" id="catTermos">
+          <svg class="category-card__image" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="termoBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#355E3B"/><stop offset="100%" stop-color="#1e3a22"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#termoBg)"/>
+            <!-- Termo -->
+            <rect x="110" y="100" width="80" height="200" rx="10" fill="#2a4b30"/>
+            <rect x="105" y="90" width="90" height="20" rx="6" fill="#1e3a22"/>
+            <rect x="108" y="80" width="84" height="16" rx="5" fill="#355E3B"/>
+            <!-- Cap -->
+            <rect x="120" y="65" width="60" height="20" rx="4" fill="#2a4b30"/>
+            <!-- Handle -->
+            <path d="M190 140 Q 220 180 190 240" stroke="#1e3a22" stroke-width="12" fill="none" stroke-linecap="round"/>
+            <!-- Label -->
+            <rect x="120" y="160" width="60" height="40" rx="4" fill="#C79A45" opacity="0.3"/>
+            <text x="150" y="185" font-family="serif" font-size="14" fill="#C79A45" text-anchor="middle">PREMIUM</text>
+            <!-- Steam -->
+            <path d="M140 82 Q 135 60 140 45" stroke="#F5F1E8" stroke-width="2" fill="none" opacity="0.3"/>
+            <path d="M155 80 Q 160 55 155 40" stroke="#F5F1E8" stroke-width="2" fill="none" opacity="0.3"/>
+            <!-- Decorative -->
+            <circle cx="150" cy="350" r="30" fill="#C79A45" opacity="0.08"/>
+          </svg>
+          <div class="category-card__overlay">
+            <span class="category-card__emoji">🧊</span>
+            <h3 class="category-card__title">Termos</h3>
+            <p class="category-card__desc">Termos de alta gama para mantener tu agua a la temperatura ideal durante todo el día.</p>
+            <a href="#productos" class="category-card__link">Ver más →</a>
+          </div>
+        </div>
+        
+        <!-- Bombillas -->
+        <div class="category-card reveal reveal--delay-3" id="catBombillas">
+          <svg class="category-card__image" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bombBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C79A45"/><stop offset="100%" stop-color="#8B6340"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#bombBg)"/>
+            <!-- Bombillas arrangement -->
+            <line x1="100" y1="350" x2="130" y2="80" stroke="#F5F1E8" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="131" cy="77" r="8" fill="#F5F1E8"/>
+            <ellipse cx="100" cy="355" rx="12" ry="18" fill="#F5F1E8" opacity="0.8"/>
+            
+            <line x1="150" y1="350" x2="155" y2="70" stroke="#D4AD62" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="155" cy="67" r="9" fill="#D4AD62"/>
+            <ellipse cx="150" cy="355" rx="13" ry="20" fill="#D4AD62" opacity="0.8"/>
+            
+            <line x1="200" y1="350" x2="180" y2="90" stroke="#F5F1E8" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="179" cy="87" r="7" fill="#F5F1E8"/>
+            <ellipse cx="200" cy="355" rx="11" ry="16" fill="#F5F1E8" opacity="0.8"/>
+            
+            <!-- Decorative circles -->
+            <circle cx="250" cy="60" r="30" fill="#fff" opacity="0.05"/>
+            <circle cx="50" cy="350" r="40" fill="#fff" opacity="0.05"/>
+          </svg>
+          <div class="category-card__overlay">
+            <span class="category-card__emoji">🥄</span>
+            <h3 class="category-card__title">Bombillas</h3>
+            <p class="category-card__desc">Bombillas de alpaca, acero inoxidable y bañadas en oro. Diseño y funcionalidad.</p>
+            <a href="#productos" class="category-card__link">Ver más →</a>
+          </div>
+        </div>
+        
+        <!-- Accesorios -->
+        <div class="category-card reveal reveal--delay-4" id="catAccesorios">
+          <svg class="category-card__image" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="accBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5F1E8"/><stop offset="100%" stop-color="#e0d8c6"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#accBg)"/>
+            <!-- Leather mate carrier -->
+            <rect x="80" y="140" width="140" height="160" rx="20" fill="#7A5230"/>
+            <rect x="90" y="150" width="120" height="140" rx="15" fill="#8B6340"/>
+            <rect x="130" y="130" width="40" height="20" rx="8" fill="#7A5230"/>
+            <!-- Strap -->
+            <line x1="150" y1="130" x2="150" y2="100" stroke="#5C3D23" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="150" cy="95" r="8" fill="none" stroke="#C79A45" stroke-width="2"/>
+            <!-- Button/clasp -->
+            <circle cx="150" cy="230" r="8" fill="#C79A45"/>
+            <!-- Stitch detail -->
+            <rect x="95" y="155" width="110" height="130" rx="12" fill="none" stroke="#5C3D23" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <!-- Small accessories -->
+            <circle cx="60" cy="350" r="15" fill="#C79A45" opacity="0.4"/>
+            <circle cx="240" cy="80" r="20" fill="#355E3B" opacity="0.15"/>
+          </svg>
+          <div class="category-card__overlay">
+            <span class="category-card__emoji">🎁</span>
+            <h3 class="category-card__title">Accesorios</h3>
+            <p class="category-card__desc">Yerberas, azucareras, porta-mates y todo lo que necesitás.</p>
+            <a href="#productos" class="category-card__link">Ver más →</a>
+          </div>
+        </div>
+        
+        <!-- Regalos Personalizados -->
+        <div class="category-card reveal reveal--delay-5" id="catRegalos">
+          <svg class="category-card__image" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="giftBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#355E3B"/><stop offset="100%" stop-color="#7A5230"/></linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#giftBg)"/>
+            <!-- Gift box -->
+            <rect x="70" y="180" width="160" height="120" rx="8" fill="#8B6340"/>
+            <rect x="70" y="165" width="160" height="25" rx="6" fill="#7A5230"/>
+            <!-- Ribbon vertical -->
+            <rect x="140" y="165" width="20" height="135" fill="#C79A45"/>
+            <!-- Ribbon horizontal -->
+            <rect x="70" y="165" width="160" height="25" fill="none"/>
+            <rect x="70" y="170" width="160" height="15" fill="#C79A45" opacity="0.4"/>
+            <!-- Bow -->
+            <ellipse cx="140" cy="160" rx="25" ry="15" fill="#C79A45"/>
+            <ellipse cx="160" cy="160" rx="25" ry="15" fill="#D4AD62"/>
+            <circle cx="150" cy="160" r="8" fill="#C79A45"/>
+            <!-- Stars -->
+            <text x="80" y="130" font-size="16" fill="#C79A45" opacity="0.5">✨</text>
+            <text x="200" y="150" font-size="20" fill="#C79A45" opacity="0.4">✨</text>
+            <text x="240" y="100" font-size="12" fill="#F5F1E8" opacity="0.3">✨</text>
+            <!-- Decorative -->
+            <circle cx="250" cy="350" r="25" fill="#C79A45" opacity="0.1"/>
+            <circle cx="50" cy="80" r="35" fill="#F5F1E8" opacity="0.06"/>
+          </svg>
+          <div class="category-card__overlay">
+            <span class="category-card__emoji">✨</span>
+            <h3 class="category-card__title">Regalos Personalizados</h3>
+            <p class="category-card__desc">Sets exclusivos con grabado personalizado. El regalo perfecto para cada ocasión.</p>
+            <a href="#productos" class="category-card__link">Ver más →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ ¿POR QUÉ ELEGIRNOS? ============ -->
+  <section class="section why-us" id="por-que">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Nuestra propuesta</span>
+        <h2 class="section-header__title">¿Por qué elegir <span>Carretón del Mate</span>?</h2>
+        <div class="section-header__divider"></div>
+      </div>
+      
+      <div class="why-us__grid">
+        <div class="why-us-card reveal reveal--delay-1" id="whyQuality">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Calidad Garantizada</h3>
+          <p class="why-us-card__text">Productos seleccionados cuidadosamente por su calidad, durabilidad y diseño.</p>
+        </div>
+        
+        <div class="why-us-card reveal reveal--delay-2" id="whyShipping">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Envíos a Todo el País</h3>
+          <p class="why-us-card__text">Envíos rápidos y seguros a todas las provincias de Argentina.</p>
+        </div>
+        
+        <div class="why-us-card reveal reveal--delay-3" id="whyAttention">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Atención Personalizada</h3>
+          <p class="why-us-card__text">Te asesoramos en cada compra para que encuentres el producto perfecto.</p>
+        </div>
+        
+        <div class="why-us-card reveal reveal--delay-4" id="whyGift">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Ideal para Regalar</h3>
+          <p class="why-us-card__text">Opciones especiales para cada ocasión: cumpleaños, empresas, eventos y más.</p>
+        </div>
+        
+        <div class="why-us-card reveal reveal--delay-5" id="whyPrice">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Precio-Calidad</h3>
+          <p class="why-us-card__text">Excelente relación precio-calidad en todos nuestros productos.</p>
+        </div>
+        
+        <div class="why-us-card reveal reveal--delay-6" id="whyVariety">
+          <div class="why-us-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <h3 class="why-us-card__title">Gran Variedad</h3>
+          <p class="why-us-card__text">Amplio catálogo de productos materos para todos los gustos y presupuestos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ PRODUCTOS DESTACADOS ============ -->
+  <section class="section products" id="productos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Los más elegidos</span>
+        <h2 class="section-header__title">Productos <span>Destacados</span></h2>
+        <div class="section-header__divider"></div>
+        <p class="section-header__subtitle">Nuestros productos más vendidos, elegidos por cientos de clientes.</p>
+      </div>
+      
+      <div class="products__grid">
+        <!-- Product 1 -->
+        <div class="product-card reveal reveal--delay-1" id="prod1">
+          <span class="product-card__badge">Más Vendido</span>
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <ellipse cx="200" cy="270" rx="100" ry="90" fill="#7A5230"/>
+              <ellipse cx="200" cy="255" rx="90" ry="45" fill="#8B6340"/>
+              <ellipse cx="200" cy="248" rx="75" ry="35" fill="#355E3B"/>
+              <ellipse cx="200" cy="244" rx="62" ry="27" fill="#4a7a52"/>
+              <ellipse cx="200" cy="250" rx="82" ry="40" fill="none" stroke="#C79A45" stroke-width="3"/>
+              <!-- Silver band detail -->
+              <rect x="135" y="300" width="130" height="8" rx="3" fill="#C79A45" opacity="0.5"/>
+              <line x1="220" y1="243" x2="265" y2="150" stroke="#C79A45" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="266" cy="147" r="7" fill="#C79A45"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Mates</span>
+            <h3 class="product-card__name">Mate de Algarrobo con Virola</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$8.500</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 2 -->
+        <div class="product-card reveal reveal--delay-2" id="prod2">
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <rect x="145" y="80" width="110" height="240" rx="14" fill="#2a4b30"/>
+              <rect x="135" y="68" width="130" height="22" rx="8" fill="#1e3a22"/>
+              <rect x="140" y="56" width="120" height="18" rx="6" fill="#355E3B"/>
+              <rect x="160" y="42" width="80" height="20" rx="5" fill="#2a4b30"/>
+              <path d="M255 120 Q 290 180 255 260" stroke="#1e3a22" stroke-width="14" fill="none" stroke-linecap="round"/>
+              <rect x="160" y="160" width="80" height="55" rx="6" fill="#C79A45" opacity="0.25"/>
+              <text x="200" y="185" font-family="serif" font-size="11" fill="#C79A45" text-anchor="middle" font-weight="bold">PREMIUM</text>
+              <text x="200" y="202" font-family="sans-serif" font-size="9" fill="#C79A45" text-anchor="middle">1 LITRO</text>
+              <rect x="145" y="316" width="110" height="8" rx="4" fill="#1e3a22"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Termos</span>
+            <h3 class="product-card__name">Termo Matero Premium 1L</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$25.000</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 3 -->
+        <div class="product-card reveal reveal--delay-3" id="prod3">
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <!-- Bombilla -->
+              <line x1="200" y1="350" x2="210" y2="80" stroke="#C79A45" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="211" cy="76" r="10" fill="#C79A45"/>
+              <ellipse cx="200" cy="358" rx="18" ry="26" fill="#C79A45" opacity="0.8"/>
+              <!-- Holes in filter -->
+              <circle cx="196" cy="350" r="1.5" fill="#8B6340"/>
+              <circle cx="200" cy="346" r="1.5" fill="#8B6340"/>
+              <circle cx="204" cy="350" r="1.5" fill="#8B6340"/>
+              <circle cx="200" cy="354" r="1.5" fill="#8B6340"/>
+              <circle cx="196" cy="358" r="1.5" fill="#8B6340"/>
+              <circle cx="204" cy="358" r="1.5" fill="#8B6340"/>
+              <!-- Ornate detail on shaft -->
+              <rect x="196" y="180" width="12" height="30" rx="2" fill="none" stroke="#D4AD62" stroke-width="1"/>
+              <line x1="198" y1="185" x2="206" y2="185" stroke="#D4AD62" stroke-width="0.5"/>
+              <line x1="198" y1="190" x2="206" y2="190" stroke="#D4AD62" stroke-width="0.5"/>
+              <line x1="198" y1="195" x2="206" y2="195" stroke="#D4AD62" stroke-width="0.5"/>
+              <line x1="198" y1="200" x2="206" y2="200" stroke="#D4AD62" stroke-width="0.5"/>
+              <line x1="198" y1="205" x2="206" y2="205" stroke="#D4AD62" stroke-width="0.5"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Bombillas</span>
+            <h3 class="product-card__name">Bombilla Alpaca Labrada</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$4.500</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 4 -->
+        <div class="product-card reveal reveal--delay-4" id="prod4">
+          <span class="product-card__badge">Pack</span>
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <!-- Box -->
+              <rect x="80" y="160" width="240" height="160" rx="10" fill="#7A5230"/>
+              <rect x="80" y="145" width="240" height="25" rx="8" fill="#8B6340"/>
+              <!-- Items inside box -->
+              <!-- Mini mate -->
+              <ellipse cx="160" cy="250" rx="35" ry="30" fill="#5C3D23"/>
+              <ellipse cx="160" cy="243" rx="30" ry="16" fill="#355E3B"/>
+              <!-- Mini termo -->
+              <rect x="220" y="195" width="35" height="80" rx="6" fill="#2a4b30"/>
+              <rect x="217" y="190" width="41" height="10" rx="4" fill="#355E3B"/>
+              <!-- Mini bombilla -->
+              <line x1="285" y1="285" x2="290" y2="200" stroke="#C79A45" stroke-width="3" stroke-linecap="round"/>
+              <!-- Ribbon -->
+              <rect x="190" y="145" width="20" height="175" fill="#C79A45" opacity="0.6"/>
+              <ellipse cx="193" cy="142" rx="18" ry="10" fill="#C79A45"/>
+              <ellipse cx="207" cy="142" rx="18" ry="10" fill="#D4AD62"/>
+              <circle cx="200" cy="142" r="6" fill="#C79A45"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Sets</span>
+            <h3 class="product-card__name">Set Matero Completo</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$18.000</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 5 -->
+        <div class="product-card reveal reveal--delay-5" id="prod5">
+          <span class="product-card__badge">Personalizable</span>
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <ellipse cx="200" cy="270" rx="95" ry="85" fill="#A0754A"/>
+              <ellipse cx="200" cy="255" rx="85" ry="42" fill="#B8894E"/>
+              <ellipse cx="200" cy="248" rx="70" ry="32" fill="#355E3B"/>
+              <ellipse cx="200" cy="244" rx="58" ry="24" fill="#4a7a52"/>
+              <!-- Leather wrap -->
+              <path d="M130 250 Q 130 320 200 340 Q 270 320 270 250" fill="#7A5230" opacity="0.7"/>
+              <!-- Engraved name -->
+              <text x="200" y="310" font-family="serif" font-size="16" fill="#C79A45" text-anchor="middle" font-style="italic">Tu nombre aquí</text>
+              <!-- Bombilla -->
+              <line x1="218" y1="242" x2="260" y2="155" stroke="#C79A45" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="261" cy="152" r="7" fill="#C79A45"/>
+              <!-- Sparkle -->
+              <text x="280" y="130" font-size="18" fill="#C79A45" opacity="0.5">✨</text>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Personalizados</span>
+            <h3 class="product-card__name">Mate Grabado Personalizado</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$12.000</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 6 -->
+        <div class="product-card reveal reveal--delay-6" id="prod6">
+          <span class="product-card__badge">Premium</span>
+          <div class="product-card__image-wrapper">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="400" fill="#F5F1E8"/>
+              <!-- Premium box -->
+              <rect x="70" y="140" width="260" height="180" rx="8" fill="#2F2F2F"/>
+              <rect x="70" y="125" width="260" height="25" rx="6" fill="#3a3a3a"/>
+              <!-- Gold trim -->
+              <rect x="74" y="144" width="252" height="172" rx="5" fill="none" stroke="#C79A45" stroke-width="1.5"/>
+              <!-- Items inside -->
+              <!-- Mate -->
+              <ellipse cx="140" cy="250" rx="30" ry="28" fill="#7A5230"/>
+              <ellipse cx="140" cy="243" rx="25" ry="14" fill="#355E3B"/>
+              <!-- Termo -->
+              <rect x="195" y="190" width="30" height="70" rx="5" fill="#355E3B"/>
+              <rect x="192" y="186" width="36" height="8" rx="3" fill="#2a4b30"/>
+              <!-- Bombilla -->
+              <line x1="265" y1="280" x2="270" y2="200" stroke="#C79A45" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Gold ribbon -->
+              <rect x="190" y="125" width="20" height="195" fill="#C79A45" opacity="0.5"/>
+              <!-- Gold label -->
+              <rect x="120" y="100" width="160" height="30" rx="4" fill="#C79A45"/>
+              <text x="200" y="120" font-family="serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">EDICIÓN PREMIUM</text>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Regalos</span>
+            <h3 class="product-card__name">Kit Regalo Premium</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">$22.000</span>
+              <a href="#contacto" class="product-card__btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="section testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Opiniones reales</span>
+        <h2 class="section-header__title">Lo que dicen nuestros <span>clientes</span></h2>
+        <div class="section-header__divider"></div>
+      </div>
+      
+      <div class="testimonials__slider reveal" id="testimonialsSlider">
+        <div class="testimonials__track" id="testimonialsTrack">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              Excelente calidad en todos los productos. Compré un set matero y superó todas mis expectativas. Súper recomendable para los amantes del mate.
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">ML</div>
+              <div class="testimonial-card__author-info">
+                <div class="testimonial-card__name">María Laura</div>
+                <div class="testimonial-card__role">Buenos Aires</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              El mate llegó perfecto y muy rápido. La atención por WhatsApp fue increíble, me ayudaron a elegir el regalo ideal para mi viejo. ¡Volvería a comprar sin dudas!
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">JR</div>
+              <div class="testimonial-card__author-info">
+                <div class="testimonial-card__name">Juan Rodríguez</div>
+                <div class="testimonial-card__role">Córdoba</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              Compré mates personalizados para todo mi equipo de trabajo. La calidad del grabado es impecable y todos quedaron encantados. Excelente servicio.
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">CF</div>
+              <div class="testimonial-card__author-info">
+                <div class="testimonial-card__name">Carolina Fernández</div>
+                <div class="testimonial-card__role">Mendoza</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              La atención fue excelente desde el primer mensaje. Me asesoraron súper bien y el producto llegó incluso antes de lo esperado. 100% recomendados.
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">PM</div>
+              <div class="testimonial-card__author-info">
+                <div class="testimonial-card__name">Pablo Martínez</div>
+                <div class="testimonial-card__role">Rosario</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonials__nav">
+          <button class="testimonials__btn" id="testimonialPrev" aria-label="Anterior testimonio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <div class="testimonials__dots" id="testimonialDots">
+            <div class="testimonials__dot testimonials__dot--active" data-index="0"></div>
+            <div class="testimonials__dot" data-index="1"></div>
+            <div class="testimonials__dot" data-index="2"></div>
+            <div class="testimonials__dot" data-index="3"></div>
+          </div>
+          <button class="testimonials__btn" id="testimonialNext" aria-label="Siguiente testimonio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ FAQ ============ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Resolvé tus dudas</span>
+        <h2 class="section-header__title">Preguntas <span>Frecuentes</span></h2>
+        <div class="section-header__divider"></div>
+      </div>
+      
+      <div class="faq__list reveal">
+        <div class="faq-item" id="faq1">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>¿Hacen envíos a todo el país?</span>
+            <div class="faq-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-inner">
+              ¡Sí! Realizamos envíos a todas las provincias de Argentina a través de correo y transporte. Los tiempos de entrega varían según la zona, pero siempre te informamos el estado de tu pedido.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item" id="faq2">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>¿Qué medios de pago aceptan?</span>
+            <div class="faq-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-inner">
+              Aceptamos transferencia bancaria, Mercado Pago (tarjetas de crédito y débito, incluyendo cuotas), efectivo contra entrega en zona y pagos a través de billeteras digitales.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item" id="faq3">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>¿Los productos tienen garantía?</span>
+            <div class="faq-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-inner">
+              Todos nuestros productos cuentan con garantía contra defectos de fabricación. Si recibís un producto con fallas, contactanos dentro de las 48 horas y te lo reponemos sin costo adicional.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item" id="faq4">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>¿Realizan personalizaciones?</span>
+            <div class="faq-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-inner">
+              ¡Sí! Ofrecemos grabado láser y personalización en mates, termos y accesorios. Podés agregar nombres, logos, fechas especiales o cualquier diseño. Ideal para regalos empresariales y eventos especiales. Consultanos por WhatsApp para más detalles.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item" id="faq5">
+          <button class="faq-item__question" aria-expanded="false">
+            <span>¿Cuánto tarda el envío en llegar?</span>
+            <div class="faq-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-inner">
+              Los envíos dentro de CABA y GBA suelen demorar entre 1 y 3 días hábiles. Para el interior del país, entre 3 y 7 días hábiles dependiendo de la zona. Siempre te enviamos el código de seguimiento para que puedas rastrear tu pedido.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ CONTACTO ============ -->
+  <section class="section contact" id="contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__label">Hablemos</span>
+        <h2 class="section-header__title">Ponete en <span>contacto</span></h2>
+        <div class="section-header__divider"></div>
+        <p class="section-header__subtitle">¿Tenés alguna consulta o querés hacer un pedido? Escribinos y te respondemos a la brevedad.</p>
+      </div>
+      
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <h3 class="contact__info-title">Estamos para ayudarte</h3>
+          <p class="contact__info-text">
+            Respondemos todas las consultas en el menor tiempo posible. También podés contactarnos directamente por WhatsApp para una atención más ágil.
+          </p>
+          
+          <div class="contact__details">
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact__detail-label">WhatsApp</div>
+                <div class="contact__detail-value">+54 9 11 1234-5678</div>
+              </div>
+            </div>
+            
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact__detail-label">Email</div>
+                <div class="contact__detail-value">info@carretondelmate.com</div>
+              </div>
+            </div>
+            
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact__detail-label">Horarios de atención</div>
+                <div class="contact__detail-value">Lunes a Viernes: 9:00 – 18:00<br>Sábados: 9:00 – 13:00</div>
+              </div>
+            </div>
+            
+            <div class="contact__detail">
+              <div class="contact__detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact__detail-label">Medios de pago</div>
+                <div class="contact__detail-value">Transferencia · Mercado Pago · Efectivo</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact__form-wrapper reveal reveal--delay-2">
+          <form class="contact__form" id="contactForm">
+            <div class="form-group">
+              <label class="form-group__label" for="contactName">Nombre completo</label>
+              <input type="text" id="contactName" class="form-group__input" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+              <label class="form-group__label" for="contactEmail">Correo electrónico</label>
+              <input type="email" id="contactEmail" class="form-group__input" placeholder="tu@email.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-group__label" for="contactMessage">Mensaje</label>
+              <textarea id="contactMessage" class="form-group__textarea" placeholder="¿En qué podemos ayudarte?" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary contact__form-btn" id="contactSubmit">
+              Enviar consulta
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+          
+          <div class="contact__form-success" id="contactSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <h3>¡Consulta enviada!</h3>
+            <p>Te responderemos a la brevedad. ¡Gracias por contactarnos!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <a href="#hero" class="nav__logo" style="margin-bottom: 1rem; display: inline-flex;">
+            <div class="nav__logo-icon">🧉</div>
+            <span class="nav__logo-text" style="color: #fff;">Carretón <em>del Mate</em></span>
+          </a>
+          <p class="footer__brand-desc">
+            Productos materos de calidad para disfrutar cada momento. Mates, termos, bombillas y regalos personalizados con envío a todo el país.
+          </p>
+          <div class="footer__social">
+            <a href="https://instagram.com/" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com/" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/5491112345678" class="footer__social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer__heading">Navegación</h4>
+          <div class="footer__links">
+            <a href="#hero" class="footer__link">Inicio</a>
+            <a href="#nosotros" class="footer__link">Nosotros</a>
+            <a href="#categorias" class="footer__link">Categorías</a>
+            <a href="#productos" class="footer__link">Productos</a>
+            <a href="#contacto" class="footer__link">Contacto</a>
+          </div>
+        </div>
+        
+        <!-- Categories -->
+        <div>
+          <h4 class="footer__heading">Categorías</h4>
+          <div class="footer__links">
+            <a href="#categorias" class="footer__link">Mates</a>
+            <a href="#categorias" class="footer__link">Termos</a>
+            <a href="#categorias" class="footer__link">Bombillas</a>
+            <a href="#categorias" class="footer__link">Accesorios</a>
+            <a href="#categorias" class="footer__link">Regalos</a>
+          </div>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h4 class="footer__heading">Contacto</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>info@carretondelmate.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>+54 9 11 1234-5678</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>Lun a Vie: 9–18hs<br>Sáb: 9–13hs</span>
+          </div>
+          
+          <h4 class="footer__heading" style="margin-top: 1.5rem;">Medios de pago</h4>
+          <div class="footer__payment">
+            <span class="footer__payment-badge">💳 Crédito</span>
+            <span class="footer__payment-badge">💳 Débito</span>
+            <span class="footer__payment-badge">🏦 Transferencia</span>
+            <span class="footer__payment-badge">📱 Mercado Pago</span>
+            <span class="footer__payment-badge">💵 Efectivo</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <span>© 2026 Carretón del Mate. Todos los derechos reservados.</span>
+        <span>Hecho con 🧉 en Argentina</span>
+      </div>
+    </div>
+  </footer>
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <div class="whatsapp-float" id="whatsappFloat">
+    <a href="https://wa.me/5491112345678?text=Hola!%20Quiero%20consultar%20sobre%20productos%20materos" class="whatsapp-float__btn" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+    <div class="whatsapp-float__tooltip">¡Chateá con nosotros!</div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
